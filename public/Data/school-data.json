@@ -1,0 +1,2779 @@
+{
+  "schoolData": [
+    {
+      "academicYear": "2021-2022",
+      "overview": {
+        "students": {
+          "total": 800,
+          "active": 760,
+          "inactive": 40
+        },
+        "teachers": {
+          "total": 40,
+          "active": 38,
+          "inactive": 2
+        },
+        "staff": {
+          "total": 18,
+          "active": 17,
+          "inactive": 1
+        },
+        "subjects": {
+          "total": 12,
+          "active": 11,
+          "inactive": 1
+        }
+      },
+      "attendance": {
+        "today": 91,
+        "thisWeek": 188,
+        "last15Days": 286,
+        "thisMonth": 389
+      },
+      "finance": {
+        "yearTotalFee": 4800000,
+        "yearTotalEarning": 4000000,
+        "monthly": [
+          {
+            "month": "January",
+            "totalFee": 380000,
+            "feeReceived": 340000,
+            "expenditure": 200000
+          },
+          {
+            "month": "February",
+            "totalFee": 390000,
+            "feeReceived": 350000,
+            "expenditure": 205000
+          },
+          {
+            "month": "March",
+            "totalFee": 400000,
+            "feeReceived": 360000,
+            "expenditure": 210000
+          },
+          {
+            "month": "April",
+            "totalFee": 410000,
+            "feeReceived": 370000,
+            "expenditure": 215000
+          },
+          {
+            "month": "May",
+            "totalFee": 420000,
+            "feeReceived": 380000,
+            "expenditure": 220000
+          },
+          {
+            "month": "June",
+            "totalFee": 430000,
+            "feeReceived": 390000,
+            "expenditure": 225000
+          },
+          {
+            "month": "July",
+            "totalFee": 440000,
+            "feeReceived": 400000,
+            "expenditure": 230000
+          },
+          {
+            "month": "August",
+            "totalFee": 450000,
+            "feeReceived": 410000,
+            "expenditure": 235000
+          },
+          {
+            "month": "September",
+            "totalFee": 460000,
+            "feeReceived": 420000,
+            "expenditure": 240000
+          },
+          {
+            "month": "October",
+            "totalFee": 470000,
+            "feeReceived": 430000,
+            "expenditure": 245000
+          },
+          {
+            "month": "November",
+            "totalFee": 480000,
+            "feeReceived": 440000,
+            "expenditure": 250000
+          },
+          {
+            "month": "December",
+            "totalFee": 490000,
+            "feeReceived": 450000,
+            "expenditure": 255000
+          }
+        ]
+      },
+      "classPerformance": [
+        {
+          "class": "Class 1",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 71
+            },
+            {
+              "name": "English",
+              "completion": 73
+            },
+            {
+              "name": "Science",
+              "completion": 75
+            },
+            {
+              "name": "Nepali",
+              "completion": 77
+            },
+            {
+              "name": "Social",
+              "completion": 79
+            },
+            {
+              "name": "Computer",
+              "completion": 81
+            },
+            {
+              "name": "GK",
+              "completion": 83
+            },
+            {
+              "name": "Moral",
+              "completion": 85
+            }
+          ]
+        },
+        {
+          "class": "Class 2",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 72
+            },
+            {
+              "name": "English",
+              "completion": 74
+            },
+            {
+              "name": "Science",
+              "completion": 76
+            },
+            {
+              "name": "Nepali",
+              "completion": 78
+            },
+            {
+              "name": "Social",
+              "completion": 80
+            },
+            {
+              "name": "Computer",
+              "completion": 82
+            },
+            {
+              "name": "GK",
+              "completion": 84
+            },
+            {
+              "name": "Moral",
+              "completion": 86
+            }
+          ]
+        },
+        {
+          "class": "Class 3",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 73
+            },
+            {
+              "name": "English",
+              "completion": 75
+            },
+            {
+              "name": "Science",
+              "completion": 77
+            },
+            {
+              "name": "Nepali",
+              "completion": 79
+            },
+            {
+              "name": "Social",
+              "completion": 81
+            },
+            {
+              "name": "Computer",
+              "completion": 83
+            },
+            {
+              "name": "GK",
+              "completion": 85
+            },
+            {
+              "name": "Moral",
+              "completion": 87
+            }
+          ]
+        },
+        {
+          "class": "Class 4",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 74
+            },
+            {
+              "name": "English",
+              "completion": 76
+            },
+            {
+              "name": "Science",
+              "completion": 78
+            },
+            {
+              "name": "Nepali",
+              "completion": 80
+            },
+            {
+              "name": "Social",
+              "completion": 82
+            },
+            {
+              "name": "Computer",
+              "completion": 84
+            },
+            {
+              "name": "GK",
+              "completion": 86
+            },
+            {
+              "name": "Moral",
+              "completion": 88
+            }
+          ]
+        },
+        {
+          "class": "Class 5",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 75
+            },
+            {
+              "name": "English",
+              "completion": 77
+            },
+            {
+              "name": "Science",
+              "completion": 79
+            },
+            {
+              "name": "Nepali",
+              "completion": 81
+            },
+            {
+              "name": "Social",
+              "completion": 83
+            },
+            {
+              "name": "Computer",
+              "completion": 85
+            },
+            {
+              "name": "GK",
+              "completion": 87
+            },
+            {
+              "name": "Moral",
+              "completion": 89
+            }
+          ]
+        },
+        {
+          "class": "Class 6",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 76
+            },
+            {
+              "name": "English",
+              "completion": 78
+            },
+            {
+              "name": "Science",
+              "completion": 80
+            },
+            {
+              "name": "Nepali",
+              "completion": 82
+            },
+            {
+              "name": "Social",
+              "completion": 84
+            },
+            {
+              "name": "Computer",
+              "completion": 86
+            },
+            {
+              "name": "GK",
+              "completion": 88
+            },
+            {
+              "name": "Moral",
+              "completion": 90
+            }
+          ]
+        },
+        {
+          "class": "Class 7",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 77
+            },
+            {
+              "name": "English",
+              "completion": 79
+            },
+            {
+              "name": "Science",
+              "completion": 81
+            },
+            {
+              "name": "Nepali",
+              "completion": 83
+            },
+            {
+              "name": "Social",
+              "completion": 85
+            },
+            {
+              "name": "Computer",
+              "completion": 87
+            },
+            {
+              "name": "GK",
+              "completion": 89
+            },
+            {
+              "name": "Moral",
+              "completion": 91
+            }
+          ]
+        },
+        {
+          "class": "Class 8",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 78
+            },
+            {
+              "name": "English",
+              "completion": 80
+            },
+            {
+              "name": "Science",
+              "completion": 82
+            },
+            {
+              "name": "Nepali",
+              "completion": 84
+            },
+            {
+              "name": "Social",
+              "completion": 86
+            },
+            {
+              "name": "Computer",
+              "completion": 88
+            },
+            {
+              "name": "GK",
+              "completion": 90
+            },
+            {
+              "name": "Moral",
+              "completion": 92
+            }
+          ]
+        },
+        {
+          "class": "Class 9",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 79
+            },
+            {
+              "name": "English",
+              "completion": 81
+            },
+            {
+              "name": "Science",
+              "completion": 83
+            },
+            {
+              "name": "Nepali",
+              "completion": 85
+            },
+            {
+              "name": "Social",
+              "completion": 87
+            },
+            {
+              "name": "Computer",
+              "completion": 89
+            },
+            {
+              "name": "GK",
+              "completion": 91
+            },
+            {
+              "name": "Moral",
+              "completion": 93
+            }
+          ]
+        },
+        {
+          "class": "Class 10",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 80
+            },
+            {
+              "name": "English",
+              "completion": 82
+            },
+            {
+              "name": "Science",
+              "completion": 84
+            },
+            {
+              "name": "Nepali",
+              "completion": 86
+            },
+            {
+              "name": "Social",
+              "completion": 88
+            },
+            {
+              "name": "Computer",
+              "completion": 90
+            },
+            {
+              "name": "GK",
+              "completion": 92
+            },
+            {
+              "name": "Moral",
+              "completion": 94
+            }
+          ]
+        },
+        {
+          "class": "Class 11",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 81
+            },
+            {
+              "name": "English",
+              "completion": 83
+            },
+            {
+              "name": "Science",
+              "completion": 85
+            },
+            {
+              "name": "Nepali",
+              "completion": 87
+            },
+            {
+              "name": "Social",
+              "completion": 89
+            },
+            {
+              "name": "Computer",
+              "completion": 91
+            },
+            {
+              "name": "GK",
+              "completion": 93
+            },
+            {
+              "name": "Moral",
+              "completion": 95
+            }
+          ]
+        },
+        {
+          "class": "Class 12",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 82
+            },
+            {
+              "name": "English",
+              "completion": 84
+            },
+            {
+              "name": "Science",
+              "completion": 86
+            },
+            {
+              "name": "Nepali",
+              "completion": 88
+            },
+            {
+              "name": "Social",
+              "completion": 90
+            },
+            {
+              "name": "Computer",
+              "completion": 92
+            },
+            {
+              "name": "GK",
+              "completion": 94
+            },
+            {
+              "name": "Moral",
+              "completion": 96
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academicYear": "2022-2023",
+      "overview": {
+        "students": {
+          "total": 850,
+          "active": 810,
+          "inactive": 40
+        },
+        "teachers": {
+          "total": 45,
+          "active": 43,
+          "inactive": 2
+        },
+        "staff": {
+          "total": 21,
+          "active": 20,
+          "inactive": 1
+        },
+        "subjects": {
+          "total": 13,
+          "active": 12,
+          "inactive": 1
+        }
+      },
+      "attendance": {
+        "today": 56,
+        "thisWeek": 126,
+        "last15Days": 267,
+        "thisMonth": 490
+      },
+      "finance": {
+        "yearTotalFee": 5200000,
+        "yearTotalEarning": 4400000,
+        "monthly": [
+          {
+            "month": "January",
+            "totalFee": 420000,
+            "feeReceived": 380000,
+            "expenditure": 200000
+          },
+          {
+            "month": "February",
+            "totalFee": 430000,
+            "feeReceived": 390000,
+            "expenditure": 205000
+          },
+          {
+            "month": "March",
+            "totalFee": 440000,
+            "feeReceived": 400000,
+            "expenditure": 210000
+          },
+          {
+            "month": "April",
+            "totalFee": 450000,
+            "feeReceived": 410000,
+            "expenditure": 215000
+          },
+          {
+            "month": "May",
+            "totalFee": 460000,
+            "feeReceived": 420000,
+            "expenditure": 220000
+          },
+          {
+            "month": "June",
+            "totalFee": 470000,
+            "feeReceived": 430000,
+            "expenditure": 225000
+          },
+          {
+            "month": "July",
+            "totalFee": 480000,
+            "feeReceived": 440000,
+            "expenditure": 230000
+          },
+          {
+            "month": "August",
+            "totalFee": 490000,
+            "feeReceived": 450000,
+            "expenditure": 235000
+          },
+          {
+            "month": "September",
+            "totalFee": 500000,
+            "feeReceived": 460000,
+            "expenditure": 240000
+          },
+          {
+            "month": "October",
+            "totalFee": 510000,
+            "feeReceived": 470000,
+            "expenditure": 245000
+          },
+          {
+            "month": "November",
+            "totalFee": 520000,
+            "feeReceived": 480000,
+            "expenditure": 250000
+          },
+          {
+            "month": "December",
+            "totalFee": 530000,
+            "feeReceived": 490000,
+            "expenditure": 255000
+          }
+        ]
+      },
+      "classPerformance": [
+        {
+          "class": "Class 1",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 73
+            },
+            {
+              "name": "English",
+              "completion": 75
+            },
+            {
+              "name": "Science",
+              "completion": 77
+            },
+            {
+              "name": "Nepali",
+              "completion": 79
+            },
+            {
+              "name": "Social",
+              "completion": 81
+            },
+            {
+              "name": "Computer",
+              "completion": 83
+            },
+            {
+              "name": "GK",
+              "completion": 85
+            },
+            {
+              "name": "Moral",
+              "completion": 87
+            }
+          ]
+        },
+        {
+          "class": "Class 2",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 74
+            },
+            {
+              "name": "English",
+              "completion": 76
+            },
+            {
+              "name": "Science",
+              "completion": 78
+            },
+            {
+              "name": "Nepali",
+              "completion": 80
+            },
+            {
+              "name": "Social",
+              "completion": 82
+            },
+            {
+              "name": "Computer",
+              "completion": 84
+            },
+            {
+              "name": "GK",
+              "completion": 86
+            },
+            {
+              "name": "Moral",
+              "completion": 88
+            }
+          ]
+        },
+        {
+          "class": "Class 3",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 75
+            },
+            {
+              "name": "English",
+              "completion": 77
+            },
+            {
+              "name": "Science",
+              "completion": 79
+            },
+            {
+              "name": "Nepali",
+              "completion": 81
+            },
+            {
+              "name": "Social",
+              "completion": 83
+            },
+            {
+              "name": "Computer",
+              "completion": 85
+            },
+            {
+              "name": "GK",
+              "completion": 87
+            },
+            {
+              "name": "Moral",
+              "completion": 89
+            }
+          ]
+        },
+        {
+          "class": "Class 4",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 76
+            },
+            {
+              "name": "English",
+              "completion": 78
+            },
+            {
+              "name": "Science",
+              "completion": 80
+            },
+            {
+              "name": "Nepali",
+              "completion": 82
+            },
+            {
+              "name": "Social",
+              "completion": 84
+            },
+            {
+              "name": "Computer",
+              "completion": 86
+            },
+            {
+              "name": "GK",
+              "completion": 88
+            },
+            {
+              "name": "Moral",
+              "completion": 90
+            }
+          ]
+        },
+        {
+          "class": "Class 5",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 77
+            },
+            {
+              "name": "English",
+              "completion": 79
+            },
+            {
+              "name": "Science",
+              "completion": 81
+            },
+            {
+              "name": "Nepali",
+              "completion": 83
+            },
+            {
+              "name": "Social",
+              "completion": 85
+            },
+            {
+              "name": "Computer",
+              "completion": 87
+            },
+            {
+              "name": "GK",
+              "completion": 89
+            },
+            {
+              "name": "Moral",
+              "completion": 91
+            }
+          ]
+        },
+        {
+          "class": "Class 6",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 78
+            },
+            {
+              "name": "English",
+              "completion": 80
+            },
+            {
+              "name": "Science",
+              "completion": 82
+            },
+            {
+              "name": "Nepali",
+              "completion": 84
+            },
+            {
+              "name": "Social",
+              "completion": 86
+            },
+            {
+              "name": "Computer",
+              "completion": 88
+            },
+            {
+              "name": "GK",
+              "completion": 90
+            },
+            {
+              "name": "Moral",
+              "completion": 92
+            }
+          ]
+        },
+        {
+          "class": "Class 7",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 79
+            },
+            {
+              "name": "English",
+              "completion": 81
+            },
+            {
+              "name": "Science",
+              "completion": 83
+            },
+            {
+              "name": "Nepali",
+              "completion": 85
+            },
+            {
+              "name": "Social",
+              "completion": 87
+            },
+            {
+              "name": "Computer",
+              "completion": 89
+            },
+            {
+              "name": "GK",
+              "completion": 91
+            },
+            {
+              "name": "Moral",
+              "completion": 93
+            }
+          ]
+        },
+        {
+          "class": "Class 8",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 80
+            },
+            {
+              "name": "English",
+              "completion": 82
+            },
+            {
+              "name": "Science",
+              "completion": 84
+            },
+            {
+              "name": "Nepali",
+              "completion": 86
+            },
+            {
+              "name": "Social",
+              "completion": 88
+            },
+            {
+              "name": "Computer",
+              "completion": 90
+            },
+            {
+              "name": "GK",
+              "completion": 92
+            },
+            {
+              "name": "Moral",
+              "completion": 94
+            }
+          ]
+        },
+        {
+          "class": "Class 9",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 81
+            },
+            {
+              "name": "English",
+              "completion": 83
+            },
+            {
+              "name": "Science",
+              "completion": 85
+            },
+            {
+              "name": "Nepali",
+              "completion": 87
+            },
+            {
+              "name": "Social",
+              "completion": 89
+            },
+            {
+              "name": "Computer",
+              "completion": 91
+            },
+            {
+              "name": "GK",
+              "completion": 93
+            },
+            {
+              "name": "Moral",
+              "completion": 95
+            }
+          ]
+        },
+        {
+          "class": "Class 10",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 82
+            },
+            {
+              "name": "English",
+              "completion": 84
+            },
+            {
+              "name": "Science",
+              "completion": 86
+            },
+            {
+              "name": "Nepali",
+              "completion": 88
+            },
+            {
+              "name": "Social",
+              "completion": 90
+            },
+            {
+              "name": "Computer",
+              "completion": 92
+            },
+            {
+              "name": "GK",
+              "completion": 94
+            },
+            {
+              "name": "Moral",
+              "completion": 96
+            }
+          ]
+        },
+        {
+          "class": "Class 11",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 83
+            },
+            {
+              "name": "English",
+              "completion": 85
+            },
+            {
+              "name": "Science",
+              "completion": 87
+            },
+            {
+              "name": "Nepali",
+              "completion": 89
+            },
+            {
+              "name": "Social",
+              "completion": 91
+            },
+            {
+              "name": "Computer",
+              "completion": 93
+            },
+            {
+              "name": "GK",
+              "completion": 95
+            },
+            {
+              "name": "Moral",
+              "completion": 97
+            }
+          ]
+        },
+        {
+          "class": "Class 12",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 84
+            },
+            {
+              "name": "English",
+              "completion": 86
+            },
+            {
+              "name": "Science",
+              "completion": 88
+            },
+            {
+              "name": "Nepali",
+              "completion": 90
+            },
+            {
+              "name": "Social",
+              "completion": 92
+            },
+            {
+              "name": "Computer",
+              "completion": 94
+            },
+            {
+              "name": "GK",
+              "completion": 96
+            },
+            {
+              "name": "Moral",
+              "completion": 98
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academicYear": "2023-2024",
+      "overview": {
+        "students": {
+          "total": 900,
+          "active": 860,
+          "inactive": 40
+        },
+        "teachers": {
+          "total": 50,
+          "active": 48,
+          "inactive": 2
+        },
+        "staff": {
+          "total": 24,
+          "active": 23,
+          "inactive": 1
+        },
+        "subjects": {
+          "total": 14,
+          "active": 13,
+          "inactive": 1
+        }
+      },
+      "attendance": {
+        "today": 93,
+        "thisWeek": 90,
+        "last15Days": 88,
+        "thisMonth": 91
+      },
+      "finance": {
+        "yearTotalFee": 5600000,
+        "yearTotalEarning": 4800000,
+        "monthly": [
+          {
+            "month": "January",
+            "totalFee": 460000,
+            "feeReceived": 420000,
+            "expenditure": 200000
+          },
+          {
+            "month": "February",
+            "totalFee": 470000,
+            "feeReceived": 430000,
+            "expenditure": 205000
+          },
+          {
+            "month": "March",
+            "totalFee": 480000,
+            "feeReceived": 440000,
+            "expenditure": 210000
+          },
+          {
+            "month": "April",
+            "totalFee": 490000,
+            "feeReceived": 450000,
+            "expenditure": 215000
+          },
+          {
+            "month": "May",
+            "totalFee": 500000,
+            "feeReceived": 460000,
+            "expenditure": 220000
+          },
+          {
+            "month": "June",
+            "totalFee": 510000,
+            "feeReceived": 470000,
+            "expenditure": 225000
+          },
+          {
+            "month": "July",
+            "totalFee": 520000,
+            "feeReceived": 480000,
+            "expenditure": 230000
+          },
+          {
+            "month": "August",
+            "totalFee": 530000,
+            "feeReceived": 490000,
+            "expenditure": 235000
+          },
+          {
+            "month": "September",
+            "totalFee": 540000,
+            "feeReceived": 500000,
+            "expenditure": 240000
+          },
+          {
+            "month": "October",
+            "totalFee": 550000,
+            "feeReceived": 510000,
+            "expenditure": 245000
+          },
+          {
+            "month": "November",
+            "totalFee": 560000,
+            "feeReceived": 520000,
+            "expenditure": 250000
+          },
+          {
+            "month": "December",
+            "totalFee": 570000,
+            "feeReceived": 530000,
+            "expenditure": 255000
+          }
+        ]
+      },
+      "classPerformance": [
+        {
+          "class": "Class 1",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 75
+            },
+            {
+              "name": "English",
+              "completion": 77
+            },
+            {
+              "name": "Science",
+              "completion": 79
+            },
+            {
+              "name": "Nepali",
+              "completion": 81
+            },
+            {
+              "name": "Social",
+              "completion": 83
+            },
+            {
+              "name": "Computer",
+              "completion": 85
+            },
+            {
+              "name": "GK",
+              "completion": 87
+            },
+            {
+              "name": "Moral",
+              "completion": 89
+            }
+          ]
+        },
+        {
+          "class": "Class 2",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 76
+            },
+            {
+              "name": "English",
+              "completion": 78
+            },
+            {
+              "name": "Science",
+              "completion": 80
+            },
+            {
+              "name": "Nepali",
+              "completion": 82
+            },
+            {
+              "name": "Social",
+              "completion": 84
+            },
+            {
+              "name": "Computer",
+              "completion": 86
+            },
+            {
+              "name": "GK",
+              "completion": 88
+            },
+            {
+              "name": "Moral",
+              "completion": 90
+            }
+          ]
+        },
+        {
+          "class": "Class 3",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 77
+            },
+            {
+              "name": "English",
+              "completion": 79
+            },
+            {
+              "name": "Science",
+              "completion": 81
+            },
+            {
+              "name": "Nepali",
+              "completion": 83
+            },
+            {
+              "name": "Social",
+              "completion": 85
+            },
+            {
+              "name": "Computer",
+              "completion": 87
+            },
+            {
+              "name": "GK",
+              "completion": 89
+            },
+            {
+              "name": "Moral",
+              "completion": 91
+            }
+          ]
+        },
+        {
+          "class": "Class 4",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 78
+            },
+            {
+              "name": "English",
+              "completion": 80
+            },
+            {
+              "name": "Science",
+              "completion": 82
+            },
+            {
+              "name": "Nepali",
+              "completion": 84
+            },
+            {
+              "name": "Social",
+              "completion": 86
+            },
+            {
+              "name": "Computer",
+              "completion": 88
+            },
+            {
+              "name": "GK",
+              "completion": 90
+            },
+            {
+              "name": "Moral",
+              "completion": 92
+            }
+          ]
+        },
+        {
+          "class": "Class 5",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 79
+            },
+            {
+              "name": "English",
+              "completion": 81
+            },
+            {
+              "name": "Science",
+              "completion": 83
+            },
+            {
+              "name": "Nepali",
+              "completion": 85
+            },
+            {
+              "name": "Social",
+              "completion": 87
+            },
+            {
+              "name": "Computer",
+              "completion": 89
+            },
+            {
+              "name": "GK",
+              "completion": 91
+            },
+            {
+              "name": "Moral",
+              "completion": 93
+            }
+          ]
+        },
+        {
+          "class": "Class 6",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 80
+            },
+            {
+              "name": "English",
+              "completion": 82
+            },
+            {
+              "name": "Science",
+              "completion": 84
+            },
+            {
+              "name": "Nepali",
+              "completion": 86
+            },
+            {
+              "name": "Social",
+              "completion": 88
+            },
+            {
+              "name": "Computer",
+              "completion": 90
+            },
+            {
+              "name": "GK",
+              "completion": 92
+            },
+            {
+              "name": "Moral",
+              "completion": 94
+            }
+          ]
+        },
+        {
+          "class": "Class 7",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 81
+            },
+            {
+              "name": "English",
+              "completion": 83
+            },
+            {
+              "name": "Science",
+              "completion": 85
+            },
+            {
+              "name": "Nepali",
+              "completion": 87
+            },
+            {
+              "name": "Social",
+              "completion": 89
+            },
+            {
+              "name": "Computer",
+              "completion": 91
+            },
+            {
+              "name": "GK",
+              "completion": 93
+            },
+            {
+              "name": "Moral",
+              "completion": 95
+            }
+          ]
+        },
+        {
+          "class": "Class 8",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 82
+            },
+            {
+              "name": "English",
+              "completion": 84
+            },
+            {
+              "name": "Science",
+              "completion": 86
+            },
+            {
+              "name": "Nepali",
+              "completion": 88
+            },
+            {
+              "name": "Social",
+              "completion": 90
+            },
+            {
+              "name": "Computer",
+              "completion": 92
+            },
+            {
+              "name": "GK",
+              "completion": 94
+            },
+            {
+              "name": "Moral",
+              "completion": 96
+            }
+          ]
+        },
+        {
+          "class": "Class 9",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 83
+            },
+            {
+              "name": "English",
+              "completion": 85
+            },
+            {
+              "name": "Science",
+              "completion": 87
+            },
+            {
+              "name": "Nepali",
+              "completion": 89
+            },
+            {
+              "name": "Social",
+              "completion": 91
+            },
+            {
+              "name": "Computer",
+              "completion": 93
+            },
+            {
+              "name": "GK",
+              "completion": 95
+            },
+            {
+              "name": "Moral",
+              "completion": 97
+            }
+          ]
+        },
+        {
+          "class": "Class 10",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 84
+            },
+            {
+              "name": "English",
+              "completion": 86
+            },
+            {
+              "name": "Science",
+              "completion": 88
+            },
+            {
+              "name": "Nepali",
+              "completion": 90
+            },
+            {
+              "name": "Social",
+              "completion": 92
+            },
+            {
+              "name": "Computer",
+              "completion": 94
+            },
+            {
+              "name": "GK",
+              "completion": 96
+            },
+            {
+              "name": "Moral",
+              "completion": 98
+            }
+          ]
+        },
+        {
+          "class": "Class 11",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 85
+            },
+            {
+              "name": "English",
+              "completion": 87
+            },
+            {
+              "name": "Science",
+              "completion": 89
+            },
+            {
+              "name": "Nepali",
+              "completion": 91
+            },
+            {
+              "name": "Social",
+              "completion": 93
+            },
+            {
+              "name": "Computer",
+              "completion": 95
+            },
+            {
+              "name": "GK",
+              "completion": 97
+            },
+            {
+              "name": "Moral",
+              "completion": 99
+            }
+          ]
+        },
+        {
+          "class": "Class 12",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 86
+            },
+            {
+              "name": "English",
+              "completion": 88
+            },
+            {
+              "name": "Science",
+              "completion": 90
+            },
+            {
+              "name": "Nepali",
+              "completion": 92
+            },
+            {
+              "name": "Social",
+              "completion": 94
+            },
+            {
+              "name": "Computer",
+              "completion": 96
+            },
+            {
+              "name": "GK",
+              "completion": 98
+            },
+            {
+              "name": "Moral",
+              "completion": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academicYear": "2024-2025",
+      "overview": {
+        "students": {
+          "total": 950,
+          "active": 910,
+          "inactive": 40
+        },
+        "teachers": {
+          "total": 55,
+          "active": 53,
+          "inactive": 2
+        },
+        "staff": {
+          "total": 27,
+          "active": 26,
+          "inactive": 1
+        },
+        "subjects": {
+          "total": 15,
+          "active": 14,
+          "inactive": 1
+        }
+      },
+      "attendance": {
+        "today": 94,
+        "thisWeek": 91,
+        "last15Days": 89,
+        "thisMonth": 92
+      },
+      "finance": {
+        "yearTotalFee": 6000000,
+        "yearTotalEarning": 5200000,
+        "monthly": [
+          {
+            "month": "January",
+            "totalFee": 500000,
+            "feeReceived": 460000,
+            "expenditure": 200000
+          },
+          {
+            "month": "February",
+            "totalFee": 510000,
+            "feeReceived": 470000,
+            "expenditure": 205000
+          },
+          {
+            "month": "March",
+            "totalFee": 520000,
+            "feeReceived": 480000,
+            "expenditure": 210000
+          },
+          {
+            "month": "April",
+            "totalFee": 530000,
+            "feeReceived": 490000,
+            "expenditure": 215000
+          },
+          {
+            "month": "May",
+            "totalFee": 540000,
+            "feeReceived": 500000,
+            "expenditure": 220000
+          },
+          {
+            "month": "June",
+            "totalFee": 550000,
+            "feeReceived": 510000,
+            "expenditure": 225000
+          },
+          {
+            "month": "July",
+            "totalFee": 560000,
+            "feeReceived": 520000,
+            "expenditure": 230000
+          },
+          {
+            "month": "August",
+            "totalFee": 570000,
+            "feeReceived": 530000,
+            "expenditure": 235000
+          },
+          {
+            "month": "September",
+            "totalFee": 580000,
+            "feeReceived": 540000,
+            "expenditure": 240000
+          },
+          {
+            "month": "October",
+            "totalFee": 590000,
+            "feeReceived": 550000,
+            "expenditure": 245000
+          },
+          {
+            "month": "November",
+            "totalFee": 600000,
+            "feeReceived": 560000,
+            "expenditure": 250000
+          },
+          {
+            "month": "December",
+            "totalFee": 610000,
+            "feeReceived": 570000,
+            "expenditure": 255000
+          }
+        ]
+      },
+      "classPerformance": [
+        {
+          "class": "Class 1",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 77
+            },
+            {
+              "name": "English",
+              "completion": 79
+            },
+            {
+              "name": "Science",
+              "completion": 81
+            },
+            {
+              "name": "Nepali",
+              "completion": 83
+            },
+            {
+              "name": "Social",
+              "completion": 85
+            },
+            {
+              "name": "Computer",
+              "completion": 87
+            },
+            {
+              "name": "GK",
+              "completion": 89
+            },
+            {
+              "name": "Moral",
+              "completion": 91
+            }
+          ]
+        },
+        {
+          "class": "Class 2",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 78
+            },
+            {
+              "name": "English",
+              "completion": 80
+            },
+            {
+              "name": "Science",
+              "completion": 82
+            },
+            {
+              "name": "Nepali",
+              "completion": 84
+            },
+            {
+              "name": "Social",
+              "completion": 86
+            },
+            {
+              "name": "Computer",
+              "completion": 88
+            },
+            {
+              "name": "GK",
+              "completion": 90
+            },
+            {
+              "name": "Moral",
+              "completion": 92
+            }
+          ]
+        },
+        {
+          "class": "Class 3",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 79
+            },
+            {
+              "name": "English",
+              "completion": 81
+            },
+            {
+              "name": "Science",
+              "completion": 83
+            },
+            {
+              "name": "Nepali",
+              "completion": 85
+            },
+            {
+              "name": "Social",
+              "completion": 87
+            },
+            {
+              "name": "Computer",
+              "completion": 89
+            },
+            {
+              "name": "GK",
+              "completion": 91
+            },
+            {
+              "name": "Moral",
+              "completion": 93
+            }
+          ]
+        },
+        {
+          "class": "Class 4",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 80
+            },
+            {
+              "name": "English",
+              "completion": 82
+            },
+            {
+              "name": "Science",
+              "completion": 84
+            },
+            {
+              "name": "Nepali",
+              "completion": 86
+            },
+            {
+              "name": "Social",
+              "completion": 88
+            },
+            {
+              "name": "Computer",
+              "completion": 90
+            },
+            {
+              "name": "GK",
+              "completion": 92
+            },
+            {
+              "name": "Moral",
+              "completion": 94
+            }
+          ]
+        },
+        {
+          "class": "Class 5",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 81
+            },
+            {
+              "name": "English",
+              "completion": 83
+            },
+            {
+              "name": "Science",
+              "completion": 85
+            },
+            {
+              "name": "Nepali",
+              "completion": 87
+            },
+            {
+              "name": "Social",
+              "completion": 89
+            },
+            {
+              "name": "Computer",
+              "completion": 91
+            },
+            {
+              "name": "GK",
+              "completion": 93
+            },
+            {
+              "name": "Moral",
+              "completion": 95
+            }
+          ]
+        },
+        {
+          "class": "Class 6",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 82
+            },
+            {
+              "name": "English",
+              "completion": 84
+            },
+            {
+              "name": "Science",
+              "completion": 86
+            },
+            {
+              "name": "Nepali",
+              "completion": 88
+            },
+            {
+              "name": "Social",
+              "completion": 90
+            },
+            {
+              "name": "Computer",
+              "completion": 92
+            },
+            {
+              "name": "GK",
+              "completion": 94
+            },
+            {
+              "name": "Moral",
+              "completion": 96
+            }
+          ]
+        },
+        {
+          "class": "Class 7",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 83
+            },
+            {
+              "name": "English",
+              "completion": 85
+            },
+            {
+              "name": "Science",
+              "completion": 87
+            },
+            {
+              "name": "Nepali",
+              "completion": 89
+            },
+            {
+              "name": "Social",
+              "completion": 91
+            },
+            {
+              "name": "Computer",
+              "completion": 93
+            },
+            {
+              "name": "GK",
+              "completion": 95
+            },
+            {
+              "name": "Moral",
+              "completion": 97
+            }
+          ]
+        },
+        {
+          "class": "Class 8",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 84
+            },
+            {
+              "name": "English",
+              "completion": 86
+            },
+            {
+              "name": "Science",
+              "completion": 88
+            },
+            {
+              "name": "Nepali",
+              "completion": 90
+            },
+            {
+              "name": "Social",
+              "completion": 92
+            },
+            {
+              "name": "Computer",
+              "completion": 94
+            },
+            {
+              "name": "GK",
+              "completion": 96
+            },
+            {
+              "name": "Moral",
+              "completion": 98
+            }
+          ]
+        },
+        {
+          "class": "Class 9",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 85
+            },
+            {
+              "name": "English",
+              "completion": 87
+            },
+            {
+              "name": "Science",
+              "completion": 89
+            },
+            {
+              "name": "Nepali",
+              "completion": 91
+            },
+            {
+              "name": "Social",
+              "completion": 93
+            },
+            {
+              "name": "Computer",
+              "completion": 95
+            },
+            {
+              "name": "GK",
+              "completion": 97
+            },
+            {
+              "name": "Moral",
+              "completion": 99
+            }
+          ]
+        },
+        {
+          "class": "Class 10",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 86
+            },
+            {
+              "name": "English",
+              "completion": 88
+            },
+            {
+              "name": "Science",
+              "completion": 90
+            },
+            {
+              "name": "Nepali",
+              "completion": 92
+            },
+            {
+              "name": "Social",
+              "completion": 94
+            },
+            {
+              "name": "Computer",
+              "completion": 96
+            },
+            {
+              "name": "GK",
+              "completion": 98
+            },
+            {
+              "name": "Moral",
+              "completion": 100
+            }
+          ]
+        },
+        {
+          "class": "Class 11",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 87
+            },
+            {
+              "name": "English",
+              "completion": 89
+            },
+            {
+              "name": "Science",
+              "completion": 91
+            },
+            {
+              "name": "Nepali",
+              "completion": 93
+            },
+            {
+              "name": "Social",
+              "completion": 95
+            },
+            {
+              "name": "Computer",
+              "completion": 97
+            },
+            {
+              "name": "GK",
+              "completion": 99
+            },
+            {
+              "name": "Moral",
+              "completion": 100
+            }
+          ]
+        },
+        {
+          "class": "Class 12",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 88
+            },
+            {
+              "name": "English",
+              "completion": 90
+            },
+            {
+              "name": "Science",
+              "completion": 92
+            },
+            {
+              "name": "Nepali",
+              "completion": 94
+            },
+            {
+              "name": "Social",
+              "completion": 96
+            },
+            {
+              "name": "Computer",
+              "completion": 98
+            },
+            {
+              "name": "GK",
+              "completion": 100
+            },
+            {
+              "name": "Moral",
+              "completion": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "academicYear": "2025-2026",
+      "overview": {
+        "students": {
+          "total": 1000,
+          "active": 960,
+          "inactive": 40
+        },
+        "teachers": {
+          "total": 60,
+          "active": 58,
+          "inactive": 2
+        },
+        "staff": {
+          "total": 30,
+          "active": 29,
+          "inactive": 1
+        },
+        "subjects": {
+          "total": 16,
+          "active": 15,
+          "inactive": 1
+        }
+      },
+      "attendance": {
+        "today": 95,
+        "thisWeek": 92,
+        "last15Days": 90,
+        "thisMonth": 93
+      },
+      "finance": {
+        "yearTotalFee": 6400000,
+        "yearTotalEarning": 5600000,
+        "monthly": [
+          {
+            "month": "January",
+            "totalFee": 540000,
+            "feeReceived": 500000,
+            "expenditure": 200000
+          },
+          {
+            "month": "February",
+            "totalFee": 550000,
+            "feeReceived": 510000,
+            "expenditure": 205000
+          },
+          {
+            "month": "March",
+            "totalFee": 560000,
+            "feeReceived": 520000,
+            "expenditure": 210000
+          },
+          {
+            "month": "April",
+            "totalFee": 570000,
+            "feeReceived": 530000,
+            "expenditure": 215000
+          },
+          {
+            "month": "May",
+            "totalFee": 580000,
+            "feeReceived": 540000,
+            "expenditure": 220000
+          },
+          {
+            "month": "June",
+            "totalFee": 590000,
+            "feeReceived": 550000,
+            "expenditure": 225000
+          },
+          {
+            "month": "July",
+            "totalFee": 600000,
+            "feeReceived": 560000,
+            "expenditure": 230000
+          },
+          {
+            "month": "August",
+            "totalFee": 610000,
+            "feeReceived": 570000,
+            "expenditure": 235000
+          },
+          {
+            "month": "September",
+            "totalFee": 620000,
+            "feeReceived": 580000,
+            "expenditure": 240000
+          },
+          {
+            "month": "October",
+            "totalFee": 630000,
+            "feeReceived": 590000,
+            "expenditure": 245000
+          },
+          {
+            "month": "November",
+            "totalFee": 640000,
+            "feeReceived": 600000,
+            "expenditure": 250000
+          },
+          {
+            "month": "December",
+            "totalFee": 650000,
+            "feeReceived": 610000,
+            "expenditure": 255000
+          }
+        ]
+      },
+      "classPerformance": [
+        {
+          "class": "Class 1",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 79
+            },
+            {
+              "name": "English",
+              "completion": 81
+            },
+            {
+              "name": "Science",
+              "completion": 83
+            },
+            {
+              "name": "Nepali",
+              "completion": 85
+            },
+            {
+              "name": "Social",
+              "completion": 87
+            },
+            {
+              "name": "Computer",
+              "completion": 89
+            },
+            {
+              "name": "GK",
+              "completion": 91
+            },
+            {
+              "name": "Moral",
+              "completion": 93
+            }
+          ]
+        },
+        {
+          "class": "Class 2",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 80
+            },
+            {
+              "name": "English",
+              "completion": 82
+            },
+            {
+              "name": "Science",
+              "completion": 84
+            },
+            {
+              "name": "Nepali",
+              "completion": 86
+            },
+            {
+              "name": "Social",
+              "completion": 88
+            },
+            {
+              "name": "Computer",
+              "completion": 90
+            },
+            {
+              "name": "GK",
+              "completion": 92
+            },
+            {
+              "name": "Moral",
+              "completion": 94
+            }
+          ]
+        },
+        {
+          "class": "Class 3",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 81
+            },
+            {
+              "name": "English",
+              "completion": 83
+            },
+            {
+              "name": "Science",
+              "completion": 85
+            },
+            {
+              "name": "Nepali",
+              "completion": 87
+            },
+            {
+              "name": "Social",
+              "completion": 89
+            },
+            {
+              "name": "Computer",
+              "completion": 91
+            },
+            {
+              "name": "GK",
+              "completion": 93
+            },
+            {
+              "name": "Moral",
+              "completion": 95
+            }
+          ]
+        },
+        {
+          "class": "Class 4",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 82
+            },
+            {
+              "name": "English",
+              "completion": 84
+            },
+            {
+              "name": "Science",
+              "completion": 86
+            },
+            {
+              "name": "Nepali",
+              "completion": 88
+            },
+            {
+              "name": "Social",
+              "completion": 90
+            },
+            {
+              "name": "Computer",
+              "completion": 92
+            },
+            {
+              "name": "GK",
+              "completion": 94
+            },
+            {
+              "name": "Moral",
+              "completion": 96
+            }
+          ]
+        },
+        {
+          "class": "Class 5",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 83
+            },
+            {
+              "name": "English",
+              "completion": 85
+            },
+            {
+              "name": "Science",
+              "completion": 87
+            },
+            {
+              "name": "Nepali",
+              "completion": 89
+            },
+            {
+              "name": "Social",
+              "completion": 91
+            },
+            {
+              "name": "Computer",
+              "completion": 93
+            },
+            {
+              "name": "GK",
+              "completion": 95
+            },
+            {
+              "name": "Moral",
+              "completion": 97
+            }
+          ]
+        },
+        {
+          "class": "Class 6",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 84
+            },
+            {
+              "name": "English",
+              "completion": 86
+            },
+            {
+              "name": "Science",
+              "completion": 88
+            },
+            {
+              "name": "Nepali",
+              "completion": 90
+            },
+            {
+              "name": "Social",
+              "completion": 92
+            },
+            {
+              "name": "Computer",
+              "completion": 94
+            },
+            {
+              "name": "GK",
+              "completion": 96
+            },
+            {
+              "name": "Moral",
+              "completion": 98
+            }
+          ]
+        },
+        {
+          "class": "Class 7",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 85
+            },
+            {
+              "name": "English",
+              "completion": 87
+            },
+            {
+              "name": "Science",
+              "completion": 89
+            },
+            {
+              "name": "Nepali",
+              "completion": 91
+            },
+            {
+              "name": "Social",
+              "completion": 93
+            },
+            {
+              "name": "Computer",
+              "completion": 95
+            },
+            {
+              "name": "GK",
+              "completion": 97
+            },
+            {
+              "name": "Moral",
+              "completion": 99
+            }
+          ]
+        },
+        {
+          "class": "Class 8",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 86
+            },
+            {
+              "name": "English",
+              "completion": 88
+            },
+            {
+              "name": "Science",
+              "completion": 90
+            },
+            {
+              "name": "Nepali",
+              "completion": 92
+            },
+            {
+              "name": "Social",
+              "completion": 94
+            },
+            {
+              "name": "Computer",
+              "completion": 96
+            },
+            {
+              "name": "GK",
+              "completion": 98
+            },
+            {
+              "name": "Moral",
+              "completion": 100
+            }
+          ]
+        },
+        {
+          "class": "Class 9",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 87
+            },
+            {
+              "name": "English",
+              "completion": 89
+            },
+            {
+              "name": "Science",
+              "completion": 91
+            },
+            {
+              "name": "Nepali",
+              "completion": 93
+            },
+            {
+              "name": "Social",
+              "completion": 95
+            },
+            {
+              "name": "Computer",
+              "completion": 97
+            },
+            {
+              "name": "GK",
+              "completion": 99
+            },
+            {
+              "name": "Moral",
+              "completion": 100
+            }
+          ]
+        },
+        {
+          "class": "Class 10",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 88
+            },
+            {
+              "name": "English",
+              "completion": 90
+            },
+            {
+              "name": "Science",
+              "completion": 92
+            },
+            {
+              "name": "Nepali",
+              "completion": 94
+            },
+            {
+              "name": "Social",
+              "completion": 96
+            },
+            {
+              "name": "Computer",
+              "completion": 98
+            },
+            {
+              "name": "GK",
+              "completion": 100
+            },
+            {
+              "name": "Moral",
+              "completion": 100
+            }
+          ]
+        },
+        {
+          "class": "Class 11",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 89
+            },
+            {
+              "name": "English",
+              "completion": 91
+            },
+            {
+              "name": "Science",
+              "completion": 93
+            },
+            {
+              "name": "Nepali",
+              "completion": 95
+            },
+            {
+              "name": "Social",
+              "completion": 97
+            },
+            {
+              "name": "Computer",
+              "completion": 99
+            },
+            {
+              "name": "GK",
+              "completion": 100
+            },
+            {
+              "name": "Moral",
+              "completion": 100
+            }
+          ]
+        },
+        {
+          "class": "Class 12",
+          "subjects": [
+            {
+              "name": "Math",
+              "completion": 90
+            },
+            {
+              "name": "English",
+              "completion": 92
+            },
+            {
+              "name": "Science",
+              "completion": 94
+            },
+            {
+              "name": "Nepali",
+              "completion": 96
+            },
+            {
+              "name": "Social",
+              "completion": 98
+            },
+            {
+              "name": "Computer",
+              "completion": 100
+            },
+            {
+              "name": "GK",
+              "completion": 100
+            },
+            {
+              "name": "Moral",
+              "completion": 100
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
